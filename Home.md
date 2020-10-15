@@ -49,6 +49,13 @@
 **Skills:** Python, APIs, Jupyter Notebook, remote sensing image processing 
 
 
+**Name:** Brian Castro <br>
+**Time zone:** PST <br>
+**Time available:** 9-3p Thur, 10-5 Fri (estimate) <br>
+**Position:** Software Engineer <br>
+**Skills:** Python, Flask. Django, APIs, some front end JS/Typescript. Geophysics. 
+
+
 **Name:** TEMPLATE COPY AND PASTE <br>
 **Time zone:** TEMPLATE <br>
 **Time available:** TEMPLATE <br>
