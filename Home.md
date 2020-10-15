@@ -3,11 +3,11 @@
 
 # Team Members
 
-Name: Kevin Lacaille
-Time zone: EST
-Time availible: 8am-4pm & 7:30pm-10pm
-Position: Software Engineer
-Skills: Image processing, statistics
+**Name:** Kevin Lacaille<br>
+**Time zone:** EST<br>
+**Time availible:** 8am-4pm & 7:30pm-10pm<br>
+**Position:** Software Engineer<br>
+**Skills:** Image processing, statistics<br>
 
 Name: Jerimiah Willhite
 Time zone: PST
