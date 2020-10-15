@@ -3,7 +3,7 @@
 **Data:** https://docs.google.com/spreadsheets/d/1UaknORRf9sfCKZuGlVqQdWu4DDKJyGEYrfZy4iyIL-Y/edit#gid=1550746556
 
 **Visualization of DETER**
-![Visualization of DETER](https://files.gitter.im/5f887c05d73408ce4ff19eab/KMw7/image.png)
+![Visualization of DETER](https://i.ibb.co/cN8fWT6/image.png)
 
 
 **Portuguese - English (thanks Brian G. Castro) :**
