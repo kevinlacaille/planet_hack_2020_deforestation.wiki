@@ -1,1 +1,1 @@
-[Planet QGIS plugin page](https://developers.planet.com/docs/integrations/qgis/)
+[Planet QGIS plugin page](https://developers.planet.com/docs/integrations/qgis/) => Entering infos leads [here](https://learn.planet.com/QGIS-Download-ty-planet.html)
