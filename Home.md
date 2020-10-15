@@ -3,6 +3,14 @@
 
 # Team Members
 
-* Jerimiah Willhite:
-    * Data Scientist with a little GCIS experience, but not much. Mainly specializing in NLP.
-    * Have experience building APIs and doing data engineering/cleaning.
+Name: Kevin Lacaille
+Time zone: EST
+Time availible: 8am-4pm & 7:30pm-10pm
+Position: Software Engineer
+Skills: Image processing, statistics
+
+Name: Jerimiah Willhite
+Time zone: PST
+Time available: 8am-11pm
+Position: Data Engineer/Data Scientist
+Skills: NLP, Data Engineering, Data Scientist
