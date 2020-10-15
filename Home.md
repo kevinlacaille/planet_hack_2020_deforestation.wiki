@@ -28,7 +28,6 @@
 **Position:** Data Engineer/Data Scientist<br>
 **Skills:** NLP, Data Engineering, Data Scientist
 
-
 **Name:** Atanas Kozarev<br>
 **Time zone:** BST<br>
 **Time availible:** 7am - 10pm <br>
@@ -40,7 +39,6 @@
 **Time available:** 8am-11pm<br>
 **Position:** CTO<br>
 **Skills:** Python, APIs, Jupyter Notebook, remote sensing image processing 
-
 
 **Name:** Brian Castro <br>
 **Time zone:** PST <br>
@@ -54,6 +52,8 @@
 **Position:** Data Scientist [LinkedIn](https://www.linkedin.com/in/aakash-gupta-5ky/) <br>
 **Skills:** Python, PyTorch, GEE, Cloud (AWS, GCP)
 
+** World Clock set to PST/EST/BST/(sorry no CEST, but close enough to calculate)/IST**
+https://www.worldtimebuddy.com/?pl=1&lid=8,5,14,30&h=8
 
 **Name:** TEMPLATE COPY AND PASTE <br>
 **Time zone:** TEMPLATE <br>
