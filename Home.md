@@ -16,6 +16,12 @@
 
 # Team Members
 
+**Name:** Guy Ziv<br>
+**Time zone:** BST<br>
+**Time available:** random<br>
+**Position:** Professor in Geography, University of Leeds<br>
+**Skills:** GEE, Python, Talking(?)<br>
+
 **Name:** Kevin Lacaille<br>
 **Time zone:** EST<br>
 **Time available:** 8am-4pm & 7:30pm-10pm<br>
