@@ -4,6 +4,7 @@
 
 **Visualization of DETER**
 ![Visualization of DETER](https://i.ibb.co/cN8fWT6/image.png)
+![Shows decline in number of IBAMA personal](https://images02.brasildefato.com.br/398942456f05aaf2526b5b6462ba446f.jpeg)
 
 
 **Portuguese - English (thanks Brian G. Castro) :**
