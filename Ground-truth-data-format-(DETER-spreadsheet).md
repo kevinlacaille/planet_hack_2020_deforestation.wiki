@@ -6,3 +6,6 @@ Data source URLs
 
 Data format (relevant columns only)
 * To be continued...
+
+Proposed new fields
+* Explorer_URL: direct link to Planet Explorer with map centered on X,Y field
