@@ -9,8 +9,8 @@
 **Position:** Software Engineer<br>
 **Skills:** Image processing, statistics<br>
 
-Name: Jerimiah Willhite
-Time zone: PST
-Time available: 8am-11pm
-Position: Data Engineer/Data Scientist
-Skills: NLP, Data Engineering, Data Scientist
+**Name:** Jerimiah Willhite<br>
+**Time zone:** PST<br>
+**Time availible:** 8am-11pm<br>
+**Position:** Data Engineer/Data Scientist<br>
+**Skills:** NLP, Data Engineering, Data Scientist
