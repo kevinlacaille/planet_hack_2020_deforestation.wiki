@@ -1,0 +1,1 @@
+[Planet QGIS plugin page](https://developers.planet.com/docs/integrations/qgis/)
