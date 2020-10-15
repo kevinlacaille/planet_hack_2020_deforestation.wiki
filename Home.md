@@ -8,14 +8,6 @@
 ![Shows decline in number of IBAMA personal](https://images02.brasildefato.com.br/398942456f05aaf2526b5b6462ba446f.jpeg)
 
 
-**Portuguese - English (thanks Brian G. Castro) :**
-* DESMATAMENTO_CR - Deforestation (CR?)
-* DESMATAMENTO_VEG - Deforestation (Vegetation?)
-* MINERACAO - Mining
-* CICATRIZ_DE_QUEIMADA - Burning Scar
-* CS_GEOMETRICO - Geometric (CS?)
-* DEGRADATION - Degredation
-
 # Team Members
 
 **Name:** Guy Ziv<br>
