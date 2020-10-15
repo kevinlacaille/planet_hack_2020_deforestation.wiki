@@ -2,7 +2,7 @@
 
 **Data:** https://docs.google.com/spreadsheets/d/1UaknORRf9sfCKZuGlVqQdWu4DDKJyGEYrfZy4iyIL-Y/edit#gid=1550746556
 
-**Portuguese - English:**
+**Portuguese - English (thanks Brian G. Castro) :**
 * DESMATAMENTO_CR - Deforestation (CR?)
 * DESMATAMENTO_VEG - Deforestation (Vegetation?)
 * MINERACAO - Mining
