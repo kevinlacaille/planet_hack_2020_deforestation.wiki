@@ -14,3 +14,10 @@
 **Time available:** 8am-11pm<br>
 **Position:** Data Engineer/Data Scientist<br>
 **Skills:** NLP, Data Engineering, Data Scientist
+
+
+**Name:** Atanas Kozarev<br>
+**Time zone:** BST<br>
+**Time availible:** 7am - 10pm <br>
+**Position:** Coding instructor - python fundamentals | Technologist <br>
+**Skills:** Jupiter Notebooks, python, fast.ai
