@@ -48,6 +48,12 @@
 **Position:** Software Engineer <br>
 **Skills:** Python, Flask. Django, APIs, some front end JS/Typescript. Geophysics. 
 
+**Name:** Aakash Gupta <br>
+**Time zone:** IST (GMT+5:30)<br>
+**Time available:** 10am -7pm (Fri) <br>
+**Position:** Data Scientist [LinkedIn](https://www.linkedin.com/in/aakash-gupta-5ky/) <br>
+**Skills:** Python, PyTorch, GEE, Cloud (AWS, GCP)
+
 
 **Name:** TEMPLATE COPY AND PASTE <br>
 **Time zone:** TEMPLATE <br>
