@@ -20,7 +20,7 @@
 **Time zone:** BST<br>
 **Time availible:** 7am - 10pm <br>
 **Position:** Coding instructor - python fundamentals | Technologist <br>
-**Skills:** Jupiter Notebooks, python, fast.ai
+**Skills:** Jupiter Notebooks, python, just getting started with the fast.ai library lesson 3/8 on the MOOC
 
 **Name:** Gilles Morain<br>
 **Time zone:** CEST (France)<br>
