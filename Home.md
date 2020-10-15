@@ -21,3 +21,10 @@
 **Time availible:** 7am - 10pm <br>
 **Position:** Coding instructor - python fundamentals | Technologist <br>
 **Skills:** Jupiter Notebooks, python, fast.ai
+
+
+**Name:** TEMPLATE COPY AND PASTE <br>
+**Time zone:** TEMPLATE <br>
+**Time availible:** TEMPLATE <br>
+**Position:** TEMPLATE <br>
+**Skills:** TEMPLATE
