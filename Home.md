@@ -2,6 +2,10 @@
 
 **Data:** https://docs.google.com/spreadsheets/d/1UaknORRf9sfCKZuGlVqQdWu4DDKJyGEYrfZy4iyIL-Y/edit#gid=1550746556
 
+**Visualization of DETER**
+![Visualization of DETER](https://ibb.co/Wcz8rKk)
+
+
 **Portuguese - English (thanks Brian G. Castro) :**
 * DESMATAMENTO_CR - Deforestation (CR?)
 * DESMATAMENTO_VEG - Deforestation (Vegetation?)
