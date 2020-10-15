@@ -1,8 +1,8 @@
 # Detecting deforestation with Planet
 
-**Data: https://docs.google.com/spreadsheets/d/1UaknORRf9sfCKZuGlVqQdWu4DDKJyGEYrfZy4iyIL-Y/edit#gid=1550746556
+**Data:** https://docs.google.com/spreadsheets/d/1UaknORRf9sfCKZuGlVqQdWu4DDKJyGEYrfZy4iyIL-Y/edit#gid=1550746556
 
-**Portuguese - English:
+**Portuguese - English:**
 * DESMATAMENTO_CR - Deforestation (CR?)
 * DESMATAMENTO_VEG - Deforestation (Vegetation?)
 * MINERACAO - Mining
