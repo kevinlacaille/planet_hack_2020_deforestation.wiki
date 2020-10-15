@@ -9,6 +9,13 @@ Data format (relevant columns only)
 
 Proposed new fields
 * Explorer_URL: direct link to Planet Explorer with map centered on X,Y field
+* Date of 1st deforestation event - start and end (2 dates for a range)
+* Area of 1st defrestation event [km2]
+* Lat/lon of roughly the center of 1st deforestation event 
+* Date of 2nd deforestation event - start and end (2 dates for a range)
+* Area of 2nd defrestation event [km2]
+* Lat/lon of roughly the center of 2nd deforestation event 
+
 
 **Portuguese - English (thanks Brian G. Castro) :**
 * DESMATAMENTO_CR - Deforestation (CR?)
