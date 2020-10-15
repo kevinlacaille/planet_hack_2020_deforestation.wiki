@@ -1,6 +1,6 @@
 # Detecting deforestation with Planet
 
-**Data:** https://docs.google.com/spreadsheets/d/1UaknORRf9sfCKZuGlVqQdWu4DDKJyGEYrfZy4iyIL-Y/edit#gid=1550746556
+**DETER Data:** https://docs.google.com/spreadsheets/d/1UaknORRf9sfCKZuGlVqQdWu4DDKJyGEYrfZy4iyIL-Y/edit#gid=1550746556
 
 **Visualization of DETER**
 ![Visualization of DETER](https://i.ibb.co/cN8fWT6/image.png)
