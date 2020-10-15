@@ -13,10 +13,4 @@
 **Time zone:** PST<br>
 **Time available:** 8am-11pm<br>
 **Position:** Data Engineer/Data Scientist<br>
-**Skills:**: NLP, Data Engineering, Data Scientist<br>
-
-**Name:** Atanas Kozarev<br>
-**Time zone:** BST<br>
-**Time available:** 8am-4pm & 7:30pm-10pm<br>
-**Position:** Software Engineer<br>
-**Skills:** Image processing, statistics<br>
+**Skills:** NLP, Data Engineering, Data Scientist
