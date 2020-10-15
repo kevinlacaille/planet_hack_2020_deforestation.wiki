@@ -1,8 +1,13 @@
+# Tutorial 
+
+[Planet QGIS plugin page](https://developers.planet.com/docs/integrations/qgis/)
+[Planet tutorial](https://developers.planet.com/planetschool/viewing-a-flood-event-with-the-planet-explorer-qgis-plugin/)
+
 # Install 
 
 **DO NOT FOLLOW THIS, LINKS TO OLD VERSION**
 
-[Planet QGIS plugin page](https://developers.planet.com/docs/integrations/qgis/) => Entering infos leads [here](https://learn.planet.com/QGIS-Download-ty-planet.html)
+Following installation link on [Planet QGIS plugin page](https://developers.planet.com/docs/integrations/qgis/) leads [here](https://learn.planet.com/QGIS-Download-ty-planet.html)
 
 **USE THIS**
 
