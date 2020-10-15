@@ -22,9 +22,15 @@
 **Position:** Coding instructor - python fundamentals | Technologist <br>
 **Skills:** Jupiter Notebooks, python, fast.ai
 
+**Name:** Gilles Morain<br>
+**Time zone:** CEST (France)<br>
+**Time available:** 8am-11pm<br>
+**Position:** CTO<br>
+**Skills:** Python, APIs, Jupyter Notebook, remote sensing image processing 
+
 
 **Name:** TEMPLATE COPY AND PASTE <br>
 **Time zone:** TEMPLATE <br>
-**Time availible:** TEMPLATE <br>
+**Time available:** TEMPLATE <br>
 **Position:** TEMPLATE <br>
 **Skills:** TEMPLATE
