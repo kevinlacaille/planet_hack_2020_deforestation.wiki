@@ -9,3 +9,11 @@ Data format (relevant columns only)
 
 Proposed new fields
 * Explorer_URL: direct link to Planet Explorer with map centered on X,Y field
+
+**Portuguese - English (thanks Brian G. Castro) :**
+* DESMATAMENTO_CR - Deforestation (CR?)
+* DESMATAMENTO_VEG - Deforestation (Vegetation?)
+* MINERACAO - Mining
+* CICATRIZ_DE_QUEIMADA - Burning Scar
+* CS_GEOMETRICO - Geometric (CS?)
+* DEGRADATION - Degredation
