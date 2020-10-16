@@ -1,6 +1,7 @@
 * Gilles 
   * collecting useful links and tools to process the input file in a semi automatic way => notifying Jerimiah
-  * documenting all discoveries on GitHub Wiki 
+  * documenting all discoveries on GitHub Wiki
+  * building a redirecting web app with Flask to have the ability to jump to Planet Explorer in comparison mode from a Google Sheet URL column
 
 * Atanas 
   * Editing the wiki
