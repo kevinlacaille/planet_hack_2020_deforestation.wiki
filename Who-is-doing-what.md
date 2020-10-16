@@ -8,4 +8,4 @@
   * not really working on anything ATM so happy to discuss on what I can help with
 
 * Jerimiah
-  * Trying to get the automatic URLs up and working properly.
+  * Sleeping. Be back at 10AM PST or earlier (7PM UTC).
